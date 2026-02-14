@@ -1,0 +1,73 @@
+body{
+    font-family: "Raleway", sans-serif;
+}
+
+#local{
+    width: 100%;
+    background-color: #0f8841;
+    padding: 10px 20px;
+    margin: 0;
+    color: white;
+
+    display: flex;
+    justify-content: center;   
+    align-items: center;      
+    gap: 15px;                 
+}
+
+
+#cities{
+    border-collapse: collapse;
+    width: 100%;
+}
+
+#cities td{
+    border: 1px solid #dedede;
+    padding: 8px;
+}
+
+#cities tr:nth-child(even){
+    background-color: #f2f2f2;
+}
+
+.col1{
+    width: 10%;
+}
+
+.col2{
+    width: 45%;
+}
+
+.clock {
+  width: 70px;
+  height: 70px;
+  border: 4px solid white;
+  border-radius: 50%;
+  position: relative;
+}
+
+.hand {
+  position: absolute;
+  bottom: 50%;
+  left: 50%;
+  transform-origin: bottom;
+  transform: translateX(-50%) rotate(0deg);
+}
+
+.hour {
+  width: 3px;
+  height: 20px;
+  background: white;
+}
+
+.minute {
+  width: 2px;
+  height: 28px;
+  background: white;
+}
+
+.second {
+  width: 1px;
+  height: 32px;
+  background: red;
+}
